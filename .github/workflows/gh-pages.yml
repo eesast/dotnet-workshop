@@ -112,7 +112,7 @@ jobs:
 
       - name: Install .NET WASM Tools
         if: steps.demo-cache.outputs.cache-hit != 'true'
-        run: dotnet workload install wasm-tools
+        run: dotnet workload install wasm-tools-net10
 
       - name: Restore WebAssembly workloads
         if: steps.demo-cache.outputs.cache-hit != 'true'
