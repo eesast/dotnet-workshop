@@ -156,18 +156,23 @@ code {
   .sidebar-open-button,
   .sidebar-collapsed .sidebar-open-button {
     position: fixed;
-    left: 16px;
-    bottom: 16px;
+    inset: var(--sidebar-button-inset, auto auto 16px 16px);
     z-index: 1001;
     display: flex;
-    width: auto;
+    width: max-content;
+    max-width: var(--sidebar-button-max-width, 100%);
     height: auto;
     align-items: center;
     gap: 8px;
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
   }
 
-  .sidebar-open-label {
+  .sidebar-open-button:not(.sidebar-icon-only) .sidebar-open-label {
     display: inline;
+    overflow-wrap: anywhere;
   }
 
   .sidebar-mobile-open .sidebar-open-button {
